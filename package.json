@@ -9,7 +9,7 @@
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git://github.com/nicolashery/cjs-umd.git"
+    "url": "git://github.com/5310/cjs-umd.git"
   },
   "dependencies": {
     "lodash": "^2.4.1",
