@@ -1,6 +1,6 @@
 {
   "name": "cjs-umd",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Bundle CommonJS source files into a single UMD file with the option to define external dependencies that will not be included",
   "bin": {
@@ -16,7 +16,7 @@
     "replacestream": "^0.1.3",
     "pure-cjs": "^1.9.2",
     "commander": "^2.1.0",
-    "umd-wrap": "^0.1.0"
+    "umd-wrap": "git://github.com/5310/umd-wrap.git"
   },
   "devDependencies": {
     "moment": "^2.5.1",
